@@ -42,7 +42,7 @@
 ><affiliation
 ><address
 ><email
->marcus.gama@gmail.com</email
+>marcus.gama@kde.org</email
 ></address
 ></affiliation
 ><contrib
@@ -547,7 +547,7 @@
 >Ajuda</guibutton
 > apresenta o Centro de Ajuda do &kde; com o manual do &skanlite;. O botão <guibutton
 >Sobre</guibutton
-> apresenta a janela 'Sobre o &kde;' para o &skanlite;. O botão de <guibutton
+> apresenta a janela 'Sobre a &kde;' para o &skanlite;. O botão de <guibutton
 >Configurações</guibutton
 > apresenta a janela de configuração e o botão para <guibutton
 >Fechar</guibutton
@@ -578,7 +578,7 @@
 
 <para
 >Tradução de Marcus Gama <email
->marcus.gama@gmail.com</email
+>marcus.gama@kde.org</email
 ></para
 > &underFDL; <para
 >O &skanlite; está licenciado sob os termos da GPL e a biblioteca 'libksane, usada pelo &skanlite;, está licenciada segundo a LGPL. Nota: a 'libsane' está licenciada segundo a GPL com uma exceção. </para>
