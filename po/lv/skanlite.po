@@ -4,13 +4,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: skanlite\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-04 00:42+0000\n"
-"PO-Revision-Date: 2024-10-14 09:30+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -53,7 +54,7 @@ msgstr "KDE skenēšanas programma, kurai pamatā ir „libksane“."
 #: main.cpp:34
 #, kde-format
 msgid "(C) 2008-2020 Kåre Särs"
-msgstr "(C) 2008—2020 Kåre Särs"
+msgstr "(C) 2008–2020 Kåre Särs"
 
 #: main.cpp:39
 #, kde-format
@@ -98,7 +99,7 @@ msgstr "Anne-Marie Mahfouf"
 #: main.cpp:47
 #, kde-format
 msgid "Writing the user manual"
-msgstr "Rakstīja lietotāja ceļvedi"
+msgstr "Rakstīja lietotāja rokasgrāmatu"
 
 #: main.cpp:49
 #, kde-format
@@ -135,8 +136,7 @@ msgstr "viesturs.zarins@mi.lu.lv, toms.trasuns@posteo.net"
 #: main.cpp:66
 #, kde-format
 msgid "Sane scanner device name. Use 'test' for test device."
-msgstr ""
-"„Sane“ skenera ierīces nosaukums. Izmantojiet „test“, lai ierīci pārbaudītu."
+msgstr "SANE skenera ierīces nosaukums. Testa ierīcei izmantojiet „test“."
 
 #: main.cpp:67
 #, kde-format
@@ -173,7 +173,7 @@ msgstr "####."
 #: SaveLocation.ui:86
 #, kde-format
 msgid "Start numbering from:"
-msgstr "Sākuma numurēšana no:"
+msgstr "Sākt numurēšanu no:"
 
 #. i18n: ectx: property (text), widget (QLabel, u_resultLabel)
 #: SaveLocation.ui:123
@@ -239,7 +239,7 @@ msgstr "Attēls"
 #: settings.ui:124
 #, kde-format
 msgid "Specify save quality:"
-msgstr "Norādiet kvalitāti:"
+msgstr "Norādīt saglabāšanas kvalitāti:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, imgQuality)
 #: settings.ui:192
@@ -251,7 +251,7 @@ msgstr "%"
 #: settings.ui:233
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, setPreviewDPI)
 #: settings.ui:239
@@ -299,7 +299,7 @@ msgstr "Izslēgt automātiskas atlases"
 #: settings.ui:319
 #, kde-format
 msgid "Revert scanner options to default values"
-msgstr "Atgriezt iestatījuma opcijas uz noklusējuma vērtībām"
+msgstr "Atjaunot skenera opcijām noklusējuma vērtības"
 
 #: skanlite.cpp:63
 #, kde-format
@@ -335,7 +335,7 @@ msgstr "%1: %2"
 #, kde-format
 msgctxt "prefix for auto naming"
 msgid "Image-"
-msgstr "Attēls—"
+msgstr "Attēls-"
 
 #: skanlite.cpp:471
 #, kde-format
@@ -343,8 +343,8 @@ msgid ""
 "The image will be saved in the PNG format, as the selected image type does "
 "not support saving 16 bit color images."
 msgstr ""
-"Attēlu programma saglabās PNG formātā, jo atlasītais attēla tips neatbalsta "
-"saglabāšanu 16 bitu krāsu attēlus."
+"Attēls tiks saglabāts PNG formātā, jo atlasītais attēla tips neatbalsta 16 "
+"bitu krāsu attēlu saglabāšanu."
 
 #: skanlite.cpp:493
 #, kde-format

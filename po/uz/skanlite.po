@@ -1,0 +1,371 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: skanlite\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-04 00:42+0000\n"
+"PO-Revision-Date: 2026-12-15 08:12+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ImageViewer.cpp:45
+#, kde-format
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: ImageViewer.cpp:48
+#, kde-format
+msgid "Zoom Out"
+msgstr "Kiçiklaştiriş"
+
+#: ImageViewer.cpp:51
+#, kde-format
+msgid "Zoom to Actual size"
+msgstr "Haqiqiy ölçamga keltiriş"
+
+#: ImageViewer.cpp:54
+#, kde-format
+msgid "Zoom to Fit"
+msgstr "Siğdiriş uçun masştablaş"
+
+#: main.cpp:30 skanlite.cpp:761
+#, kde-format
+msgid "Skanlite"
+msgstr "Skanlite"
+
+#: main.cpp:32
+#, kde-format
+msgid "Scanning application by KDE based on libksane."
+msgstr "libksane asosidagi KDE skanerlaş ilovasi."
+
+#: main.cpp:34
+#, kde-format
+msgid "(C) 2008-2020 Kåre Särs"
+msgstr "© 2008–2020 Kåre Särs"
+
+#: main.cpp:39
+#, kde-format
+msgid "Kåre Särs"
+msgstr "Kåre Särs"
+
+#: main.cpp:39
+#, kde-format
+msgid "developer"
+msgstr "dasturçi"
+
+#: main.cpp:41
+#, kde-format
+msgid "Gregor Mi"
+msgstr "Gregor Mi"
+
+#: main.cpp:41 main.cpp:43
+#, kde-format
+msgid "contributor"
+msgstr "hissa qöşuvçi"
+
+#: main.cpp:43
+#, kde-format
+msgid "Arseniy Lartsev"
+msgstr "Arseniy Lartsev"
+
+#: main.cpp:45
+#, kde-format
+msgid "Gilles Caulier"
+msgstr "Gilles Caulier"
+
+#: main.cpp:45 main.cpp:49
+#, kde-format
+msgid "Importing libksane to extragear"
+msgstr "libksane ni extragear ga import qiliş"
+
+#: main.cpp:47
+#, kde-format
+msgid "Anne-Marie Mahfouf"
+msgstr "Anne-Marie Mahfouf"
+
+#: main.cpp:47
+#, kde-format
+msgid "Writing the user manual"
+msgstr "Foydalanuvçi qöllanmasini yoziş"
+
+#: main.cpp:49
+#, kde-format
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:51
+#, kde-format
+msgid "Chusslove Illich"
+msgstr "Chusslove Illich"
+
+#: main.cpp:51 main.cpp:53
+#, kde-format
+msgid "Help with translations"
+msgstr "Tarjimalarda yordam"
+
+#: main.cpp:53
+#, kde-format
+msgid "Albert Astals Cid"
+msgstr "Albert Astals Cid"
+
+#: main.cpp:56
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: main.cpp:56
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: main.cpp:66
+#, kde-format
+msgid "Sane scanner device name. Use 'test' for test device."
+msgstr ""
+"Sane skaner qurilmasi nomi. Sinov qurilmasi uçun 'test' dan foydalaning."
+
+#: main.cpp:67
+#, kde-format
+msgid "device"
+msgstr "qurilma"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, SaveLocation)
+#: SaveLocation.ui:20
+#, kde-format
+msgid "Save Location"
+msgstr "Saqlaş joyi"
+
+#. i18n: ectx: property (text), widget (QLabel, locationLabel)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: SaveLocation.ui:28 settings.ui:80
+#, kde-format
+msgid "Save Location:"
+msgstr "Saqlaş joyi:"
+
+#. i18n: ectx: property (text), widget (QLabel, namePrefixLabel)
+#: SaveLocation.ui:55
+#, kde-format
+msgid "Name & Format:"
+msgstr "Nom va format:"
+
+#. i18n: ectx: property (text), widget (QLabel, numberLabel)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: SaveLocation.ui:74 settings.ui:112
+#, kde-format
+msgid "####."
+msgstr "####."
+
+#. i18n: ectx: property (text), widget (QLabel, numStartFromLabel)
+#: SaveLocation.ui:86
+#, kde-format
+msgid "Start numbering from:"
+msgstr "Raqamlaşni şundan boşlaş:"
+
+#. i18n: ectx: property (text), widget (QLabel, u_resultLabel)
+#: SaveLocation.ui:123
+#, kde-format
+msgid "Example:"
+msgstr "Misol:"
+
+#. i18n: ectx: property (text), widget (QLabel, u_resultValue)
+#: SaveLocation.ui:130
+#, kde-format
+msgid "/home/joe/example.png"
+msgstr "/home/joe/example.png"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SkanliteSettings)
+#: settings.ui:14
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: settings.ui:20
+#, kde-format
+msgid "Image saving"
+msgstr "Rasmni saqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: settings.ui:26
+#, kde-format
+msgid "Preview before saving:"
+msgstr "Saqlaşdan oldin köriş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: settings.ui:46
+#, kde-format
+msgid "Save mode:"
+msgstr "Saqlaş rejimi:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, saveModeCB)
+#: settings.ui:60
+#, kde-format
+msgid "Open the save dialog for every image"
+msgstr "Har bir rasm uçun saqlaş oynasini oçiş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, saveModeCB)
+#: settings.ui:65
+#, kde-format
+msgid "Open the save dialog for the first image only"
+msgstr "Faqat birinçi rasm uçun saqlaş oynasini oçiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: settings.ui:90
+#, kde-format
+msgid "Name && Format:"
+msgstr "Nom va format:"
+
+#. i18n: ectx: property (text), widget (QLineEdit, imgPrefix)
+#: settings.ui:105
+#, kde-format
+msgid "Image"
+msgstr "Rasm"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: settings.ui:124
+#, kde-format
+msgid "Specify save quality:"
+msgstr "Saqlaş sifatini körsatiş:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, imgQuality)
+#: settings.ui:192
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (title), widget (QGroupBox, generalGB)
+#: settings.ui:233
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: property (text), widget (QCheckBox, setPreviewDPI)
+#: settings.ui:239
+#, kde-format
+msgid "Set preview resolution (DPI)"
+msgstr "Oldindan köriş aniqligini (DPI) belgilaş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, previewDPI)
+#: settings.ui:253
+#, kde-format
+msgid "50"
+msgstr "50"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, previewDPI)
+#: settings.ui:258
+#, kde-format
+msgid "75"
+msgstr "75"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, previewDPI)
+#: settings.ui:263
+#, kde-format
+msgid "100"
+msgstr "100"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, previewDPI)
+#: settings.ui:268
+#, kde-format
+msgid "150"
+msgstr "150"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, previewDPI)
+#: settings.ui:273
+#, kde-format
+msgid "300"
+msgstr "300"
+
+#. i18n: ectx: property (text), widget (QCheckBox, u_disableSelections)
+#: settings.ui:286
+#, kde-format
+msgid "Disable automatic selections"
+msgstr "Avtomatik tanlaşlarni öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, revertOptions)
+#: settings.ui:319
+#, kde-format
+msgid "Revert scanner options to default values"
+msgstr "Skaner parametrlarini andoza qiymatlariga qaytariş"
+
+#: skanlite.cpp:63
+#, kde-format
+msgid "Configure..."
+msgstr "Sozlaş..."
+
+#: skanlite.cpp:67
+#, kde-format
+msgid "Reselect scanner device"
+msgstr "Skaner qurilmasini qayta tanlaş"
+
+#: skanlite.cpp:91
+#, kde-format
+msgid "Saving: %v kB"
+msgstr "Saqlanmoqda: %v KB"
+
+#: skanlite.cpp:187
+#, kde-format
+msgid "Skanlite Settings"
+msgstr "Skanlite sozlamalari"
+
+#: skanlite.cpp:207 skanlite.cpp:303
+#, kde-format
+msgid "Opening the selected scanner failed."
+msgstr "Tanlangan skanerni oçib bölmadi."
+
+#: skanlite.cpp:317
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: skanlite.cpp:336
+#, kde-format
+msgctxt "prefix for auto naming"
+msgid "Image-"
+msgstr "Rasm-"
+
+#: skanlite.cpp:471
+#, kde-format
+msgid ""
+"The image will be saved in the PNG format, as the selected image type does "
+"not support saving 16 bit color images."
+msgstr ""
+"Tanlangan rasm turi 16 bitli rangli rasmlarni saqlaşni qöllab-quvvatlamagani "
+"sababli, rasm PNG formatida saqlanadi."
+
+#: skanlite.cpp:493
+#, kde-format
+msgid "New Image File Name"
+msgstr "Yangi rasm fayli nomi"
+
+#: skanlite.cpp:593
+#, kde-format
+msgid "Failed to save image"
+msgstr "Rasmni saqlab bölmadi"
+
+#: skanlite.cpp:606
+#, kde-format
+msgid "Failed to upload image"
+msgstr "Rasmni yuklab bölmadi"
+
+#: skanlite.cpp:757
+#, kde-format
+msgctxt "@title:window %1 = scanner maker, %2 = scanner model"
+msgid "%1 %2 - Skanlite"
+msgstr "%1 %2 — Skanlite"
+
+#: skanlite.cpp:759
+#, kde-format
+msgctxt "@title:window %1 = scanner device"
+msgid "%1 - Skanlite"
+msgstr "%1 — Skanlite"
