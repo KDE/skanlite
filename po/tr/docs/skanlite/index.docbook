@@ -1,0 +1,597 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE"
+><!-- change language only here -->
+]>
+
+<book id="skanlite" lang="&language;">
+
+<bookinfo>
+<title
+>&skanlite; El Kitabı</title>
+
+<authorgroup>
+<author
+><firstname
+>Kåre</firstname
+> <surname
+>Särs</surname
+> <affiliation
+> <address
+><email
+>kare dot sars at iki dot fi</email
+></address>
+</affiliation>
+</author>
+<author
+><firstname
+>Anne-Marie</firstname
+> <surname
+>Mahfouf</surname
+> <affiliation
+> <address
+>&Anne-Marie.Mahfouf.mail;</address>
+</affiliation>
+</author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2008, 2013</year>
+<holder
+>Kåre Särs</holder>
+</copyright>
+<copyright>
+<year
+>2008</year>
+<holder
+>&Anne-Marie.Mahfouf;</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2016‒08‒24</date>
+<releaseinfo
+>&skanlite; 2.0.0</releaseinfo>
+
+<abstract>
+<para
+>&skanlite;, görselleri taramak ve kaydetmek dışında bir şey yapmayan bir görsel tarama uygulamasıdır. </para>
+<para
+>&skanlite;, görsel tarayıcılarını denetlemek için SANE kitaplığının &kde; arayüzü olan libksane’i temel alır.</para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>kdegraphics</keyword>
+<keyword
+>tarayıcı</keyword>
+<keyword
+>görseller</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+<para
+>&skanlite;, görselleri taramak ve kaydetmek dışında bir şey yapmayan basit bir görsel tarama uygulamasıdır. &skanlite;, taranan her görsel için bir kaydetme iletişim kutusu açabilir veya görselleri kendiliğinden oluşturulan ad ve biçimle belirtilen bir klasöre hemen kaydedebilir. Kullanıcı, taranan görselin kaydedilmeden önce gösterilmesini de seçebilir.</para>
+<para
+>&skanlite;, görselleri &Qt; tarafından desteklenen tüm biçimlerde kaydedebilir. Örneğin şu biçimler: <itemizedlist>
+<listitem
+><para
+>png (renk başına 8 ve 16 bit) </para
+></listitem>
+<listitem
+><para
+>jpeg, jpg, jpeg 2000 </para
+></listitem>
+<listitem
+><para
+>bmp </para
+></listitem>
+</itemizedlist>
+</para>
+
+<note
+><para
+>Tarayıcınızın destek durumunu SANE projesinin web sitesindeki <ulink url="http://www.sane-project.org/sane-supported-devices.html"
+>Desteklenen Aygıtlar sayfasından</ulink
+> denetleyebilirsiniz.</para
+></note>
+
+</chapter>
+
+<chapter id="using-skanlite">
+<title
+>&skanlite; Kullanımı</title>
+
+<sect1 id="scanner-selection">
+<title
+>Tarayıcı Seçimi</title>
+<para
+>Varsayılan tarayıcı, bir uçbirimde <userinput
+>skanlite -d [aygıt adı]</userinput
+> kullanılarak &skanlite; komut satırında belirtilebilir. Seçilen tarayıcı açılamazsa veya varsayılan tarayıcı verilmemişse bir tarayıcı seçim iletişim kutusu açılır. </para>
+
+<screenshot>
+     <screeninfo
+>&skanlite; tarayıcı seçim iletişim kutusu</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="choose-scanner.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>&skanlite; tarayıcı seçim iletişim kutusu</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Kullanıcı, kullanılacak tarayıcıyı seçip tarayıcıyı açmak için <guibutton
+>Tamam</guibutton
+> düğmesine basabilir. <guibutton
+>İptal</guibutton
+> düğmesine basmak &skanlite; uygulamasından çıkılmasına neden olur. </para>
+
+<screenshot>
+     <screeninfo
+>Tarayıcı bulunamadı</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="no-scanner-found.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Tarayıcı bulunamadı</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Belki tarayıcı takılı olmadığı veya kapalı olduğu için hiçbir aygıt bulunamadıysa bunu düzeltin. Ardından tarayıcı listesini yeniden yüklemek için <guibutton
+>Aygıt listesini yeniden yükle</guibutton
+> kullanılabilir.</para
+> 
+<note
+><para
+>Tüm sürücüler/arka uçlar bu özelliği desteklemez. Bu durumda &skanlite; uygulamasından çıkın, tarayıcınızı bağlayın ve uygulamayı yeniden başlatın.</para>
+</note>
+
+</sect1>
+</chapter>
+
+<chapter id="main-window">
+<title
+>&skanlite; Ana Penceresi</title>
+<screenshot>
+     <screeninfo
+>&skanlite; ana penceresi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="main-window.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>&skanlite; ana penceresi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Ana pencerede kullanıcının iki tarama seçeneği kümesi vardır: <guilabel
+>Temel Seçenekler</guilabel
+> ve <guilabel
+>Tarayıcıya Özel Seçenekler</guilabel
+>. <guilabel
+>Temel Seçenekler</guilabel
+> sekmesi, SANE tarayıcı arka uçlarının sağladığı en yaygın parametreleri; <guilabel
+>Tarayıcıya Özel Seçenekler</guilabel
+> sekmesi ise arka ucun tüm seçeneklerini içerir. Burada listelenen seçenekler, sürücünüzün SANE desteğine bağlıdır: libksane (&skanlite; bunu kullanır), SANE’in sağladığı parametre türlerinin çoğunu görüntüleyebilmelidir (analog gama tabloları şu anda desteklenmez). </para>
+
+<screenshot>
+     <screeninfo
+>Tarayıcıya Özel Seçenekler sekmesi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="other-options.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Tarayıcıya Özel Seçenekler sekmesi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Tarayıcıya özel seçenekler, arka uçların daha ayrıntılı seçeneklerini içerir. &skanlite; (libksane), bu seçenekler için özel bir işlem yapmaz. </para>
+
+<para
+>Ayarlarınızdan memnunsanız seçenekler bölücüsünün üstündeki küçük oku kullanabilirsiniz. Tıklandığında seçenekleri daraltır veya genişletir. Daraltıcı, ön izleme alanının üzerine binebilir; ancak fare imleci daraltıcının dışına çıktığında solarak kaybolur.</para
+>  
+
+<sect1 id="scanning">
+<title
+>Tarama</title>
+<para
+>Bir görseli taramak için kullanıcı bir ön izleme taramasıyla başlayabilir, ardından son taramanın yapılacağı alanı seçebilir. Ön izleme taraması, ön izleme düğmesine basılarak başlatılır. </para>
+
+<screenshot>
+     <screeninfo
+>Ön İzleme Düğmesi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="preview-button.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Ön İzleme Düğmesi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Ön izleme tarandığında son görselin alanı seçilebilir. </para>
+<screenshot>
+     <screeninfo
+>Seçim ve yakınlaştırma</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="zoom-in.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Seçim ve yakınlaştırma</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+>Görseli daha iyi seçmek için kullanıcı yakınlaşabilir, uzaklaşabilir, geçerli seçime yakınlaşabilir veya tüm ön izlemeyi pencereye sığdırabilir. </para>
+<screenshot>
+     <screeninfo
+>“Sığdır” düğmesi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="zoom-to-fit.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>“Sığdır” düğmesi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Görsel seçildiğinde son tarama düğmesine basılarak son görsel alınabilir. </para>
+
+<screenshot>
+     <screeninfo
+>Son tarama düğmesi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="final-button.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Son tarama düğmesi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Taramanın ilerlemesini görürsünüz. </para>
+<screenshot>
+     <screeninfo
+>Tarama sürüyor</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="scanning.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Tarama sürüyor</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+>Ayarlarda <guilabel
+>Kaydetmeden önce ön izle</guilabel
+> seçiliyse taranan görsel, aşağıdaki ekran görüntüsünde görebileceğiniz gibi bir ön izleme penceresinde görüntülenir. <guibutton
+>Kaydet</guibutton
+> düğmesine basılırsa görsel kaydedilir, <guibutton
+>At</guibutton
+> düğmesine basılırsa ön izleme atılır ve ana pencereye dönülür. </para>
+<screenshot>
+     <screeninfo
+>Ön İzleme Penceresi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="preview.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Ön İzleme Penceresi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+</sect1>
+
+<sect1 id="scanning-multiple-selections">
+<title
+>Birden Çok Seçimi Tarama</title>
+<para
+>Bazen bir görselin yalnızca belirli bölümleri gerekir. Tüm resmi tarayıp ardından farklı görsel bölümlerini ayrı dosyalara kaydetmek için bir grafik uygulaması (&eg; &kolourpaint;) kullanmak yerine &skanlite; uygulamasının çoklu seçim özelliğini kullanın. </para>
+<screenshot>
+     <screeninfo
+>Birden Çok Seçim</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="multiple-selections.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Birden Çok Seçim</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+>Bir ön izleme tarayın, ardından ön izlemede görselin ilk bölümünü seçmek için &LMB; kullanın. Fare imlecini seçili alanın üzerine getirin ve alanı seçmek için yeşil <guiicon
+>+</guiicon
+> simgesine tıklayın. Seçili alanlar kırmızı bir kenarlıkla gösterilir. Şimdi görselin sonraki bölümlerini aynı biçimde seçin.</para>
+<para
+>Tek bir seçimi kaldırmak için fare imlecini alanın üzerine getirin ve kırmızı <guiicon
+>-</guiicon
+> simgesine tıklayın. &RMB; ile açılan bağlam menüsündeki <guilabel
+>Seçimleri Temizle</guilabel
+> ögesiyle ön izlemedeki tüm seçimler kaldırılabilir. </para>
+<para
+>Tarayıcınıza iki ayrı görsel veya fotoğraf yerleştirip ön izlemeyi başlattıysanız &skanlite;, farklı alanları kendiliğinden önceden seçer. Bu davranış, ayarlar iletişim kutusundan kapatılabilir. </para>
+<para
+>Seçiminizden memnunsanız tüm seçimlerin son toplu taramasını başlatın. Görseller, ayarlar iletişim kutusunda açıklanan toplu yeniden adlandırma özelliği kullanılarak kaydedilir. </para>
+</sect1>
+
+<sect1 id="settings">
+<title
+>&skanlite; Ayarları</title>
+<para
+><guibutton
+>Ayarlar</guibutton
+> düğmesine tıklandığında ayarlar iletişim kutusu ana pencerenin önünde açılır. En önemli ayarları burada seçebilirsiniz. </para>
+
+<screenshot>
+    <screeninfo
+>&skanlite; ayarlar iletişim kutusunun ekran görüntüsü</screeninfo>
+    <mediaobject>
+        <imageobject>
+            <imagedata fileref="settings.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+            <phrase
+>&skanlite; ayarlar iletişim kutusu</phrase>
+        </textobject>
+    </mediaobject>
+</screenshot>
+
+<para
+><variablelist>
+<varlistentry>
+<term
+><guilabel
+>Kaydetmeden önce ön izle</guilabel
+></term>
+<listitem
+><para
+>Kullanıcı, görseli kaydetmeden önce ön izlemeyi seçebilir. Bu durumda <guilabel
+>Kaydetmeden önce ön izle</guilabel
+> seçeneği işaretli bırakılabilir. Kullanıcı görseli ön izlemek istemiyorsa bu seçeneğin imi kaldırılmalıdır. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Kaydetme kipi</guilabel
+></term>
+<listitem>
+<para
+>Bu ayar, &skanlite; uygulamasının görselleri nasıl kaydedeceğini seçmenizi sağlar. <guilabel
+>Her görsel için kaydetme penceresini aç</guilabel
+> seçeneğini seçerseniz taranan her görsel için kaydetme iletişim kutusu açılır. &skanlite; uygulamasının kendiliğinden kaydetmesini (bir adı kendiliğinden oluşturup görseli önceden tanımlı bir klasöre kaydetmesini) yeğliyorsanız <guilabel
+>Yalnızca ilk görsel için kaydetme penceresini aç</guilabel
+> seçeneğini seçebilirsiniz. Bu seçenek, taranan ilk görsel için aşağıdaki “Kaydetme Konumu” iletişim kutusunu açar.</para>
+<para>
+    <screenshot>
+        <screeninfo
+>&skanlite; kaydetme konumu iletişim kutusunun ekran görüntüsü</screeninfo>
+        <mediaobject>
+            <imageobject>
+                <imagedata fileref="save-location.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+                <phrase
+>&skanlite; Kaydetme Konumu iletişim kutusu.</phrase>
+            </textobject>
+        </mediaobject>
+    </screenshot>
+</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Kaydetme Konumu</guilabel
+></term>
+<listitem
+><para
+>Bu ayar, varsayılan kaydetme konumunu ve dosya adlandırmasını tanımlar. Varsayılan kaydetme konumu ev klasörünüzdür; bu konumu <guibutton
+>...</guibutton
+> düğmesine tıklayarak değiştirebilirsiniz. </para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Ad ve biçim</guilabel
+></term>
+<listitem
+><para
+>Bu parametre, kendiliğinden kaydedilen görsellerin ön ekini tanımlar ve aynı zamanda kaydetme iletişim kutusunda görsel için önerilen addır. Kendiliğinden kaydedilen görselin, her görsel kaydedildiğinde artan sayısal bir son eki olur (### yerine sayılar konur). </para
+><para
+>Dosyanın kaydetme biçimini de seçebilirsiniz; varsayılan png’dir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Kaydetme kalitesini belirt</guilabel
+></term>
+<listitem
+><para
+>Kullanıcı, görselleri kaydetmek için kullanılacak görsel kalitesini belirtmeyi seçebilir. Görsel kalitesi ayarı, kaydetme için kullanılan sıkıştırma düzeyini etkiler. <guilabel
+>Kaydetme kalitesini belirt</guilabel
+> işaretli değilse kalite, &Qt; tarafından seçilen varsayılan değerdir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Ön izleme çözünürlüğünü ayarla (DPI)</guilabel
+></term>
+<listitem
+><para
+>&skanlite;, uygun bir çözünürlük elde etmeye çalışmak için buluşsal yöntemler kullanır; ancak bu başarısız olursa ve çözünürlük pek yüksek veya düşük kalırsa ön izleme çözünürlüğü bu seçenekle elle ayarlanabilir. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Kendiliğinden seçimleri devre dışı bırak</guilabel
+></term>
+<listitem
+><para
+>Kendiliğinden seçimler varsayılan olarak etkindir ve libksane, bir ön izlemenin ardından ön izlemedeki görselleri kendiliğinden seçmeye çalışır ve seçili alanları toplu tarar. &eg; tarayıcıya iki fotoğraf koyup ön izleme yaparsanız &skanlite;, fotoğrafların seçimlerini kendiliğinden ekler.</para>
+<para
+>Öte yandan genellikle belge tarıyorsanız kendiliğinden seçim, belgelerdeki birçok farklı bölümü seçebilir ve seçimleri elle kaldırmanız gerekebilir. Bunu önlemek için onay kutusunu işaretleyin ve kendiliğinden seçimi devre dışı bırakın. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Varsayılan Değerlere Dön</guilabel
+></term>
+<listitem
+><para
+>Son kullanılan ayarlar başlangıçta yeniden yüklenir. Seçenekleri bozduysanız (örneğin bazı arka uçlarda bulunan renk düzeltme ayarlarını ne anlama geldiklerini bilmeden değiştirdiyseniz) görsel çok tuhaf görünmeye başlayabilir. Bu durum için bu seçenek, ayarı, arka uç ve libksane varsayılanlarının bir birleşimi olan varsayılan değerlere döndürmenin bir yolunu sağlar. </para
+></listitem>
+</varlistentry>
+</variablelist
+></para>
+</sect1>
+
+<sect1 id="help">
+<title
+>Yardım, Hakkında, Ayarlar ve Kapat</title>
+<para
+>Ana pencerenin altında <guibutton
+>Yardım</guibutton
+>, <guibutton
+>Hakkında</guibutton
+>, <guibutton
+>Ayarlar</guibutton
+> ve <guibutton
+>Kapat</guibutton
+> düğmelerini bulursunuz.</para>
+
+<screenshot>
+     <screeninfo
+>Ana Pencere Düğmeleri</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="buttons-main.png" format="PNG"/>
+	  </imageobject>
+	    <textobject>
+	    <phrase
+>Ana Pencere Düğmeleri</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<para
+><guibutton
+>Yardım</guibutton
+> düğmesi, &skanlite; kılavuzuyla &kde; Yardım Merkezi’ni açar. <guibutton
+>Hakkında</guibutton
+> düğmesi, &skanlite; için &kde; Hakkında iletişim kutusunu açar. <guibutton
+>Ayarlar</guibutton
+> düğmesi ayarlar iletişim kutusunu görüntüler, <guibutton
+>Kapat</guibutton
+> düğmesi ise &skanlite; uygulamasından çıkmak için kullanılır.</para>
+</sect1>
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+<para
+>&skanlite; </para>
+<para
+>Program telif hakkı 2007 Kåre Särs <email
+>kare dot sars at iki dot fi</email
+> </para>
+<para
+>Katkıcılar: <itemizedlist
+> <listitem
+><para
+>Yazar: Kåre Särs <email
+>kare dot sars at iki dot fi</email
+></para>
+</listitem>
+</itemizedlist>
+</para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; <para
+>&skanlite;, GPL ile; &skanlite; tarafından kullanılan libksane kitaplığı ise LGPL ile lisanslanmıştır. Not: libsane, bir istisnayla GPL altında lisanslanmıştır. </para>
+</chapter>
+
+&documentation.index;
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+-->
